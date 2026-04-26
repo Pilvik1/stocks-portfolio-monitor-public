@@ -1,0 +1,58 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Real portfolio data
+holdings.yaml
+holdings.*.yaml
+portfolio.yaml
+portfolio.*.yaml
+positions.yaml
+positions.*.yaml
+transactions.yaml
+transactions.*.yaml
+watchlist.yaml
+watchlist.*.yaml
+strategy.md
+strategy.*.md
+private-notes.md
+
+# Runtime/generated files
+.cache/
+digests/
+last_run.json
+logs/
+exports/
+broker_exports/
+broker-exports/
+statements/
+downloads/
+*.log
+*.jsonl
+*.csv
+*.xlsx
+*.xls
+*.tsv
+*.parquet
+*.sqlite
+*.db
+
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.pyc
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
